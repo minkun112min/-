@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-06",
-  "updated_at": "2026-12-06T11:00:20+09:00",
+  "date": "2026-12-08",
+  "updated_at": "2026-12-08T11:00:15+09:00",
   "mart_updated": {
     "dhn": "2026-10-29T10:43:12+09:00",
     "ogq": "2026-11-24T11:00:20+09:00",
-    "gjs": "2026-12-06T11:00:20+09:00"
+    "gjs": "2026-12-08T11:00:15+09:00"
   },
   "failed": [
     "엘마트 광주점"
   ],
   "notes": {
     "dhn": "#홈마트1등의자신감#10월26~27일(월~화요일)",
-    "gjs": "12월 06일  일요일"
+    "gjs": "12월 08일  화요일"
   },
   "items": [
     {
@@ -3080,7 +3080,7 @@
     },
     {
       "mart": "gjs",
-      "name": "안동부사 특/10개",
+      "name": "안동부사 특/8개",
       "price": 9900,
       "original_price": null,
       "section": "",
@@ -3113,23 +3113,23 @@
     {
       "mart": "gjs",
       "name": "황제 소갈비살 100g",
-      "price": 4300,
+      "price": 4980,
       "original_price": null,
       "section": "",
       "badge": ""
     },
     {
       "mart": "gjs",
-      "name": "한우 꽃등심 100g",
-      "price": 6980,
+      "name": "한돈 생돼지갈비 600g/1근",
+      "price": 5980,
       "original_price": null,
       "section": "",
       "badge": ""
     },
     {
       "mart": "gjs",
-      "name": "한돈 생삽겹살 600g/1근",
-      "price": 12800,
+      "name": "양념 간장주물럭 1.8kg/3근",
+      "price": 12900,
       "original_price": null,
       "section": "",
       "badge": ""
@@ -3144,8 +3144,16 @@
     },
     {
       "mart": "gjs",
-      "name": "생물대구 1마리",
-      "price": 9900,
+      "name": "생물오징어 2마리/대",
+      "price": 12900,
+      "original_price": null,
+      "section": "",
+      "badge": "방문구매전용"
+    },
+    {
+      "mart": "gjs",
+      "name": "생물멸치 400g/1근",
+      "price": 4000,
       "original_price": null,
       "section": "",
       "badge": "방문구매전용"
@@ -3160,16 +3168,16 @@
     },
     {
       "mart": "gjs",
-      "name": "참치회 1접시",
-      "price": 24900,
+      "name": "숭어회 1접시",
+      "price": 17900,
       "original_price": null,
       "section": "",
       "badge": "방문구매전용"
     },
     {
       "mart": "gjs",
-      "name": "대방어회 1접시",
-      "price": 34900,
+      "name": "참소라숙회 1접시",
+      "price": 9900,
       "original_price": null,
       "section": "",
       "badge": "방문구매전용"
@@ -3184,6 +3192,14 @@
     },
     {
       "mart": "gjs",
+      "name": "동물행복유정란 30구/판",
+      "price": 6990,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
       "name": "맥심모카골드 210T",
       "price": 28900,
       "original_price": null,
@@ -3192,32 +3208,8 @@
     },
     {
       "mart": "gjs",
-      "name": "일품 왕란 30구/판",
-      "price": 5990,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "리챔 300g*3",
-      "price": 8990,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
       "name": "사조 참치액 900ml",
       "price": 4490,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "비피더스 명장 125ml*8/3종",
-      "price": 1990,
       "original_price": null,
       "section": "",
       "badge": ""
@@ -3242,30 +3234,6 @@
       "mart": "gjs",
       "name": "사조마일드참치 200g",
       "price": 2590,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "르샤트라 보타닉 리필 1.5L/5종각",
-      "price": 3990,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "동원 자연산 골뱅이 300g",
-      "price": 5990,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "풀무원 가쓰오우동 4인",
-      "price": 5990,
       "original_price": null,
       "section": "",
       "badge": ""
@@ -3305,7 +3273,7 @@
     {
       "mart": "gjs",
       "name": "왕바나나 1송이",
-      "price": 3900,
+      "price": 4900,
       "original_price": null,
       "section": "",
       "badge": ""
@@ -3416,16 +3384,8 @@
     },
     {
       "mart": "gjs",
-      "name": "흙생강 100g",
-      "price": 790,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "콜라비 1개",
-      "price": 1280,
+      "name": "적두(팥) 10kg/자루",
+      "price": 148000,
       "original_price": null,
       "section": "",
       "badge": ""
@@ -3433,6 +3393,22 @@
     {
       "mart": "gjs",
       "name": "시금치 1단",
+      "price": 1980,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
+      "name": "봄동 100g",
+      "price": 450,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
+      "name": "콜라비 2개",
       "price": 1980,
       "original_price": null,
       "section": "",
@@ -3449,7 +3425,7 @@
     {
       "mart": "gjs",
       "name": "홍갓 1단",
-      "price": 2980,
+      "price": 4980,
       "original_price": null,
       "section": "",
       "badge": ""
@@ -3480,6 +3456,14 @@
     },
     {
       "mart": "gjs",
+      "name": "국산다진마늘 2kg/1봉",
+      "price": 9800,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
       "name": "국산다진생강 1kg/1봉",
       "price": 7980,
       "original_price": null,
@@ -3496,16 +3480,8 @@
     },
     {
       "mart": "gjs",
-      "name": "고구마/호박/밤 1.5kg/1상자",
-      "price": 4980,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "황제 갈비살 100g",
-      "price": 4300,
+      "name": "한우1+ 꽃등심 100g",
+      "price": 9900,
       "original_price": null,
       "section": "",
       "badge": ""
@@ -3568,6 +3544,22 @@
     },
     {
       "mart": "gjs",
+      "name": "한돈 돼지갈비 600g/1근",
+      "price": 5980,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
+      "name": "양념 간장주물럭 1.8k/3근",
+      "price": 12900,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
       "name": "다향토종닭 1수",
       "price": 8900,
       "original_price": null,
@@ -3576,47 +3568,15 @@
     },
     {
       "mart": "gjs",
-      "name": "생새우 400g/1근",
-      "price": 16800,
-      "original_price": null,
-      "section": "",
-      "badge": "방문구매전용"
-    },
-    {
-      "mart": "gjs",
       "name": "횟감용생굴 400g/1근",
-      "price": 8000,
+      "price": 6800,
       "original_price": null,
       "section": "",
       "badge": "방문구매전용"
     },
     {
       "mart": "gjs",
-      "name": "동해안 생물 오징어 2마리/특대",
-      "price": 19800,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "생물 대구 1마리",
-      "price": 9900,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "자연산 장어 3마리",
-      "price": 9900,
-      "original_price": null,
-      "section": "",
-      "badge": ""
-    },
-    {
-      "mart": "gjs",
-      "name": "황태구이 3마리",
+      "name": "생물 오징어 2마리/대",
       "price": 12900,
       "original_price": null,
       "section": "",
@@ -3624,7 +3584,23 @@
     },
     {
       "mart": "gjs",
-      "name": "제주 참조기 대/7마리",
+      "name": "생물 고등어 2마리",
+      "price": 9900,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
+      "name": "생물 멸치 400g/1근",
+      "price": 4000,
+      "original_price": null,
+      "section": "",
+      "badge": ""
+    },
+    {
+      "mart": "gjs",
+      "name": "반건조 양미리 1두룹",
       "price": 12900,
       "original_price": null,
       "section": "",
@@ -3640,7 +3616,7 @@
     },
     {
       "mart": "gjs",
-      "name": "과메기 1팩",
+      "name": "초밥 12피스",
       "price": 9900,
       "original_price": null,
       "section": "",
@@ -3656,8 +3632,40 @@
     },
     {
       "mart": "gjs",
-      "name": "회덮밥 1팩",
+      "name": "문어숙회 1접시",
       "price": 9900,
+      "original_price": null,
+      "section": "",
+      "badge": "방문구매전용"
+    },
+    {
+      "mart": "gjs",
+      "name": "과메기 1팩",
+      "price": 9900,
+      "original_price": null,
+      "section": "",
+      "badge": "방문구매전용"
+    },
+    {
+      "mart": "gjs",
+      "name": "갑오징어회 1접시",
+      "price": 9900,
+      "original_price": null,
+      "section": "",
+      "badge": "방문구매전용"
+    },
+    {
+      "mart": "gjs",
+      "name": "연어회 1접시",
+      "price": 19900,
+      "original_price": null,
+      "section": "",
+      "badge": "방문구매전용"
+    },
+    {
+      "mart": "gjs",
+      "name": "숭어회 1팩",
+      "price": 17900,
       "original_price": null,
       "section": "",
       "badge": "방문구매전용"
