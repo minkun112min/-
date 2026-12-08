@@ -1,10 +1,10 @@
-민식당 특가 수집 시작 2026. 12. 6. 오전 11:00:03 (코드: main)
+민식당 특가 수집 시작 2026. 12. 8. 오전 11:00:02 (코드: main)
 [gjs]
   GET https://gjs.pabal.net/ → 200, 160자
-  ↪ 이동 안내 발견: https://gjs.pabal.net/page/gjs.pabal.net/336934_202612060937.html
-  GET https://gjs.pabal.net/page/gjs.pabal.net/336934_202612060937.html → 200, 429809자
-  ✅ 업로드 inbox/gjs-20261206-110003.html (429892자)
+  ↪ 이동 안내 발견: https://gjs.pabal.net/page/gjs.pabal.net/336934_202612080934.html
+  GET https://gjs.pabal.net/page/gjs.pabal.net/336934_202612080934.html → 200, 433995자
+  ✅ 업로드 inbox/gjs-20261208-110002.html (434078자)
 [ogq]
   GET https://ogq.pabal.net/ → 200, 2229자
-  ✅ 업로드 inbox/ogq-20261206-110006.html (2269자)
+  ✅ 업로드 inbox/ogq-20261208-110005.html (2269자)
 (기록 저장 시도 1)
